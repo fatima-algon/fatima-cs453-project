@@ -43,3 +43,9 @@ These are supplied course study material. Cite adaptations and explain your own 
 Explicitly save progress from Colab to **your own private repository**, not to this public starter. Drive autosave does not update GitHub. Use the download/upload fallback if integration fails.
 
 Reopen the committed notebook in a fresh Colab session and verify it runs. Submit your **repository URL and final commit URL** in the Google Classroom assignment, then select **Turn in**. The due date/time is announced there; invite GitHub username `AliElzaileek`. This repository does not issue extra deadlines or marks. The full course project continues after the professor returns.
+My Submission — Cleaning Robot
+Task: After-Hours Cleaning Robot
+Variant: Assigned variant in project.ipynb (start S, dirty targets D and F, reference graph, and heuristics table)
+Files: project.ipynb, README.md
+Dependencies: Python 3.x standard library (collections.deque, heapq, copy.deepcopy)
+Run Steps: Open project.ipynb in Google Colab, run Runtime > Restart and run all, and verify BFS, A*, edge cases, and simulation outputs complete without errors.
